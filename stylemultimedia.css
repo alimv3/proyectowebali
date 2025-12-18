@@ -1,0 +1,36 @@
+h1{
+   font-family: 'Times New Roman', Times, serif;
+   color: rgb(0, 0, 0);
+   background-color: rgba(255, 165, 143, 0.918);
+}
+ a{
+    font-family: 'Times New Roman', Times, serif;
+    background-color: rgba(223, 123, 143, 0.849);
+    color: brown;
+ }
+ h2{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: rgb(0, 0, 0);
+    background-color: rgb(248, 114, 105);
+    font-size: medium;
+ }
+ p{
+   font-family: 'Times New Roman', Times, serif;
+   color: black;
+    background-color: rgb(238, 116, 79);
+ }
+ table{
+    background-color: indianred;
+ }
+ th{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-style: oblique;
+
+ }
+td{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-style: oblique;
+}
+body{
+    background-color: lightsalmon;
+}

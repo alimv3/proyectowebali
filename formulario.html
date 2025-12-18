@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>formulario</title>
+    <style>
+     label{
+        font-family: Georgia, 'Times New Roman', Times, serif;
+        color: black;
+        background-color: darksalmon;
+     }
+     input{
+        font-family: Georgia, 'Times New Roman', Times, serif;
+        color: black;
+        background-color: darkseagreen;
+     }
+     option{
+        background-color: lemonchiffon;
+     }
+     a{
+        font-size: larger;
+        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        color: rgb(10, 10, 10);
+     }
+     select{
+        background-color: khaki;
+     }
+     button{
+        background-color: lightsalmon;
+     }
+     body{
+        background-color: palegoldenrod;
+     }
+     img:hover{
+         transform: scale(1.1);
+         
+     }
+    </style>
+</head>
+<body>
+    <center><h1>Formulario </h1></center>
+    <h2>¡Llena este formulario para saber tu opinion!</h2>
+   <center> <img src="https://dosideas.com/images/stories/coaching/cover/dibujo-personas-opinando.jpg" alt="imagen educativa" width="300" height="200"></center>
+   <form action="https://formsubmit.co/milenaalitom@gmail.com" method="POST" />
+        
+    <label for="nombre">Nombre:</label><br>
+    <input type="text" id="nombre" name="nombre" required><br><br>
+
+    <label for="correo">Correo electrónico:</label><br>
+    <input type="email" id="correo" name="correo" required><br><br>
+
+    <label for="telefono">Teléfono:</label><br>
+    <input type="tel" id="telefono" name="telefono"><br><br>
+
+    <label for="mensaje">Mensaje:</label><br>
+    <textarea id="mensaje" name="mensaje" rows="4" cols="30" required></textarea><br><br>
+
+    <label>Género:</label><br>
+    <input type="radio" id="masculino" name="genero" value="masculino">
+    <label for="masculino">Masculino</label><br>
+
+    <input type="radio" id="femenino" name="genero" value="femenino">
+    <label for="femenino">Femenino</label><br><br>
+
+    <label for="pais">País:</label><br>
+    <select id="pais" name="pais">
+      <option value="mx">México</option>
+      <option value="es">España</option>
+      <option value="ar">Argentina</option>
+      <option value="ar">Colombia</option>
+      <option value="ar">Ecuador</option>
+      <option value="ar">Peru</option>
+      <option value="ar">Bolivia</option>
+    </select><br><br>
+
+    <input type="checkbox" id="terminos" name="terminos" required>
+    <label for="terminos">Acepto los términos y condiciones</label><br><br>
+
+    <button type="submit">Enviar</button>
+    <button type="reset">Limpiar</button>
+    
+
+
+  </form>
+<a href="multimediali.html">⬅ Volver a la página principal</a>
+
+</body>
+</html>
